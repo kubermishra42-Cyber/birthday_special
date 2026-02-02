@@ -1,0 +1,139 @@
+:root {
+    --primary: #ff4d6d;
+    --gold: #ffd700;
+    --glass: rgba(255, 255, 255, 0.1);
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    font-family: 'Poppins', sans-serif;
+    background-color: #000;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* Timer Section (Main Site) */
+#main-site {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1a0a1a, #000);
+}
+
+.love-card {
+    text-align: center;
+    padding: 40px 20px;
+    width: 85%;
+    max-width: 450px;
+    background: var(--glass);
+    backdrop-filter: blur(15px);
+    border-radius: 30px;
+    border: 1px solid rgba(255, 77, 109, 0.4);
+    box-shadow: 0 0 20px rgba(255, 77, 109, 0.3);
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+.main-title { font-family: 'Dancing Script'; font-size: 2.2rem; color: var(--primary); margin: 0; }
+.countdown { font-size: 2.2rem; font-weight: bold; margin: 20px 0; color: #fff; text-shadow: 0 0 10px var(--primary); }
+
+/* Celebration Overlay */
+#celebration-screen {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #000;
+    z-index: 9999;
+    overflow-y: auto;
+    flex-direction: column;
+    align-items: center;
+}
+
+#fireworksCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.celebration-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 0;
+}
+
+/* Elements Styles */
+.big-heart { font-size: 5rem; animation: beat 1s infinite; filter: drop-shadow(0 0 10px red); }
+@keyframes beat { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.15); } }
+
+.bday-wish { font-family: 'Dancing Script'; font-size: 2.5rem; text-shadow: 0 0 15px var(--primary); margin: 20px 0; text-align: center; }
+
+/* Cake */
+.cake-wrapper { position: relative; width: 150px; margin: 30px auto; }
+.cake-body { height: 70px; background: var(--primary); border-radius: 15px 15px 0 0; border-bottom: 4px solid #d63384; }
+.cake-base { height: 12px; background: #fff; border-radius: 5px; }
+.candle { width: 8px; height: 25px; background: #fff; position: absolute; top: -25px; left: 71px; border-radius: 4px; }
+.candle::after { content: '🔥'; position: absolute; top: -22px; left: -6px; animation: flicker 0.3s infinite; }
+@keyframes flicker { 0%, 100% { opacity: 0.8; } 50% { opacity: 1; } }
+
+/* Memories */
+.memory-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; width: 90%; max-width: 500px; margin: 30px 0; }
+.memory-card { border: 3px solid var(--gold); border-radius: 10px; overflow: hidden; box-shadow: 0 0 15px var(--gold); }
+.memory-card img { width: 100%; display: block; }
+
+/* Letter */
+.letter-container { 
+    width: 85%; max-width: 480px; background: rgba(255, 255, 255, 0.95); 
+    padding: 25px; border-radius: 15px; color: #333; 
+    font-family: 'Dancing Script'; font-size: 1.4rem; line-height: 1.6;
+    margin: 40px 0; box-shadow: 0 0 25px var(--primary);
+}
+
+/* Video */
+/* Video Container Fix */
+.video-container-small { 
+    width: 90%; 
+    max-width: 400px; 
+    aspect-ratio: 16/9; 
+    border: 3px solid var(--primary); 
+    border-radius: 15px; 
+    overflow: hidden; 
+    margin: 20px auto 80px; 
+    box-shadow: 0 0 20px var(--primary);
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Video Tag specific styling */
+/* .video-container-small video { 
+    width: 100% !important; 
+    height: 100% !important; 
+    object-fit: cover; /* Video ko box mein fit karega */
+ */
+.video-container-small video {
+    width: 100% !important;
+    height: 100% !important;
+    display: block;
+    object-fit: cover;
+}
+

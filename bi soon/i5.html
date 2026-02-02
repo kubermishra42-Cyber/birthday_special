@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Queen ❤️</title>
+    <link rel="stylesheet" href="style4.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body onclick="createSparkle(event)">
+
+    <audio id="bday-music" loop><source src="romantic-music.mp3" type="audio/mpeg"></audio>
+
+    <div id="main-site">
+        <div class="bg-gradient"></div>
+        <div class="hero">
+            <div class="love-card neon-glow">
+                <h2 class="pre-title">To My Dearest Wifu These For You My Love ,Thora sa wait kijiye Bas 4 feb tak ...</h2>
+                <h1 class="main-title">Something Special For You  ✨</h1>
+                <div class="countdown" id="timer">00 : 00 : 00 : 00</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="celebration-screen">
+        <canvas id="fireworksCanvas"></canvas>
+        <div id="balloon-container"></div>
+        
+        <div class="celebration-content">
+            <div class="big-heart">❤️</div>
+            <h1 class="bday-wish">HAPPY BIRTHDAY MY DEAR WIFU ❤️</h1>
+            
+            <div class="cake-wrapper neon-box">
+                <div class="candle"></div>
+                <div class="cake-body"></div>
+                <div class="cake-base"></div>
+            </div>
+
+            <h2 class="section-title">Our Beautiful Memories ✨</h2>
+            <div class="memory-grid">
+                <div class="memory-card gold-frame"><img src="images/memory1.jpg"></div>
+                <div class="memory-card gold-frame"><img src="images/memory2..jpg"></div>
+                <div class="memory-card gold-frame"><img src="images/memory3.jpg"></div>
+                <div class="memory-card gold-frame"><img src="images/memory4..jpg"></div>
+            </div>
+
+            <div class="letter-container neon-glow">
+                <h2 class="letter-title">A Message For You 💌</h2>
+                <div id="typing-letter" class="handwritten"></div>
+            </div>
+            <div class="video-container-small neon-border">
+    <!-- <video id="myVideo" width="100%" loop muted playsinline>
+        <source src="images/video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video> -->
+    <video id="myVideo" width="100%" loop muted  preload="auto">
+    <source src="images/video.mp4" type="video/mp4">
+</video>
+</div>
+          
+            <p class="final-note">Forever Yours My Dear wifu ,Bestie ,My Momma ,My Gf ❤️</p>
+        </div>
+        <button id="music-btn" class="glass-btn" onclick="toggleMusic()">🎵 Play Music</button>
+    </div>
+
+    <script src="script4.js"></script>
+</body>
+</html>
