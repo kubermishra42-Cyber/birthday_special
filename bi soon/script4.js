@@ -1,5 +1,5 @@
 // Configuration
-const bdayDate = new Date("February 4, 2026 00:00:00").getTime();
+const bdayDate = new Date("February 3, 2026 00:00:00").getTime();
 const letterMessage = "My Dearest Wifu, you are the most beautiful part of my life. Every second with you is a blessing. I promise to love you more with every passing heartbeat. Happy Birthday, my Queen! ,i pray aaj aapka day sabse best day ho aapko sari khusiya mile aapki sari wishes puri ho hamesha aap hamesha smile karte rahe hamesha haste rahe aap apni and guruji and mummy ke sare sapne pure kare aapke sare sapne pure ,Happiest Birthday My Dear wifu Aap Hamesha smile karte  ❤️";
 
 let typingStarted = false;
@@ -9,7 +9,7 @@ function updateTimer() {
     const now = new Date();
     
     // Testing: Change '4' to current date to see result
-    if (now.getMonth() === 1 && now.getDate() === 4) { 
+    if (now.getMonth() === 1 && now.getDate() === 3) { 
         showCelebration();
         return;
     }
@@ -219,4 +219,5 @@ function toggleMusic() {
         if(vdo) vdo.pause();
         btn.innerText = "🎵 Play Music";
     }
+
 }
